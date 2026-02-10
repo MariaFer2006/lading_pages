@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Masterclass gratuita: Maestro de las Ventas. Descubre la profesión de Closer High Ticket.">
+    <title>Maestro de las Ventas - Reserva tu lugar gratis</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons & Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .hero {
+            padding: 160px 0 100px;
+            background: radial-gradient(circle at top right, rgba(255, 107, 53, 0.15), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(56, 189, 248, 0.1), transparent 40%);
+        }
+
+        .form-container {
+            padding: 3rem;
+            margin-top: -50px;
+            z-index: 10;
+        }
+
+        .input-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 1.2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .authority-img {
+            border-radius: 2rem;
+            box-shadow: var(--shadow-premium);
+            border: 1px solid var(--glass-border);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header
+        style="position: fixed; top: 0; width: 100%; z-index: 100; background: rgba(15,23,42,0.8); backdrop-filter: blur(10px); padding: 1.5rem 0; border-bottom: 1px solid var(--glass-border);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo outfit" style="font-size: 1.8rem; font-weight: 900; letter-spacing: -1px;">
+                <span class="text-primary">MEGA</span>SALES
+            </div>
+            <a href="#registro" class="btn btn-primary" style="padding: 0.7rem 1.5rem; font-size: 0.9rem;">Reserva tu
+                lugar</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="grid-2">
+                <div data-aos="fade-right">
+                    <span class="badge text-primary" style="border-color: rgba(255, 107, 53, 0.3);">Evento Gratuito y en
+                        Vivo</span>
+                    <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem;">
+                        Maestro de las Ventas: <br>
+                        <span class="text-gradient">La nueva profesión de Closer High Ticket</span>
+                    </h1>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 550px;">
+                        Aprende la habilidad mejor pagada del mercado digital y descubre cómo generar ingresos desde
+                        casa ayudando a cerrar ventas de alto valor.
+                    </p>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <i class="fas fa-check-circle text-primary"></i>
+                        <span>Sin promesas vacías. Sin humo. Proceso real.</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" id="registro">
+                    <div class="glass-card form-container">
+                        <div class="text-center" style="margin-bottom: 2rem;">
+                            <h3 style="font-size: 1.8rem;">Registro de Invitado</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Cupos limitados para la sesión en
+                                vivo</p>
+                        </div>
+
+                        <form id="leadForm" action="https://services.leadconnectorhq.com/hooks/AQUI_VA_TU_WEBHOOK"
+                            method="POST">
+                            <!-- GHL Tracking -->
+                            <input type="hidden" name="tags" value="Lead – Maestro de las Ventas">
+
+                            <div class="input-group">
+                                <label>Nombre Completo</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" name="first_name" class="input-field" placeholder="Tu nombre"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>Correo Electrónico</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" name="email" class="input-field" placeholder="tu@email.com"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>WhatsApp / Teléfono</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-phone"></i>
+                                    <input type="tel" name="phone" class="input-field" placeholder="+52 1..." required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                                🔴 RESERVAR MI LUGAR GRATUITO
+                            </button>
+
+                            <p class="text-center"
+                                style="font-size: 0.8rem; margin-top: 1.2rem; color: var(--text-muted);">
+                                <i class="fas fa-lock" style="margin-right: 5px;"></i> Registro 100% seguro.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promise Section -->
+    <section class="section-padding" style="background: rgba(15, 23, 42, 0.5);">
+        <div class="container">
+            <div class="glass-card" style="padding: 4rem; border-color: rgba(255, 107, 53, 0.2);">
+                <h2 class="outfit text-center" style="font-size: 2.5rem; margin-bottom: 3rem;">Durante esta masterclass
+                    gratuita vas a descubrir:</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <div style="display: flex; gap: 1rem;">
+                        <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem; margin-top: 5px;"></i>
+                        <p style="font-size: 1.1rem;">Cómo funciona el mundo real del High Ticket Closer</p>
+                    </div>
+                    <div style="display: flex; gap: 1rem;">
+                        <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem; margin-top: 5px;"></i>
+                        <p style="font-size: 1.1rem;">Por qué las ventas se han convertido en la habilidad #1 del siglo
+                            XXI</p>
+                    </div>
+                    <div style="display: flex; gap: 1rem;">
+                        <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem; margin-top: 5px;"></i>
+                        <p style="font-size: 1.1rem;">Cómo personas comunes están generando $3,000 a $10,000 USD
+                            mensuales</p>
+                    </div>
+                    <div style="display: flex; gap: 1rem;">
+                        <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem; margin-top: 5px;"></i>
+                        <p style="font-size: 1.1rem;">El camino para formarte, practicar y convertirte en un closer
+                            rentable</p>
+                    </div>
+                </div>
+                <p class="text-center outfit" style="margin-top: 3rem; font-size: 1.3rem; color: var(--text-light);">
+                    👉 Sin promesas vacías. Sin humo. Con proceso real.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bullets Section -->
+    <section class="section-padding" style="background: rgba(0,0,0,0.2);">
+        <div class="container">
+            <h2 class="text-center outfit" style="font-size: 2.5rem; margin-bottom: 4rem;" data-aos="fade-up">Lo que vas
+                a descubrir en la Masterclass:</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <div class="glass-card" style="padding: 2.5rem;" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-rocket feature-icon"></i>
+                    <h4>Nueva Profesión Digital</h4>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">Por qué los Closers son las personas más
+                        buscadas por empresas digitales hoy.</p>
+                </div>
+                <div class="glass-card" style="padding: 2.5rem;" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-dollar-sign feature-icon"></i>
+                    <h4>Ventas High Ticket</h4>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">Cómo generar comisiones de $500, $1,000 o más
+                        por una sola venta.</p>
+                </div>
+                <div class="glass-card" style="padding: 2.5rem;" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-home feature-icon"></i>
+                    <h4>Trabajo Remoto</h4>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">El sistema exacto para trabajar desde
+                        cualquier lugar del mundo con solo internet.</p>
+                </div>
+                <div class="glass-card" style="padding: 2.5rem;" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-chart-line feature-icon"></i>
+                    <h4>Ingresos Escalables</h4>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">Cómo pasar de cero a tus primeros $3,000 -
+                        $10,000 USD mensuales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para quién es -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center outfit" style="font-size: 2.5rem; margin-bottom: 4rem;">Este entrenamiento es ideal
+                si eres:</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <div class="glass-card" style="padding: 2rem; border-left: 4px solid var(--primary);">
+                    <h4 style="margin-bottom: 1rem;">Emprendedor o networker</h4>
+                    <p style="color: var(--text-muted);">De la industria multinivel.</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; border-left: 4px solid var(--primary);">
+                    <h4 style="margin-bottom: 1rem;">Vendedor</h4>
+                    <p style="color: var(--text-muted);">Que quiere subir de nivel y de ingresos.</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; border-left: 4px solid var(--primary);">
+                    <h4 style="margin-bottom: 1rem;">Aspirante a Ventas</h4>
+                    <p style="color: var(--text-muted);">Alguien que quiere aprender ventas de verdad (no teoría).</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; border-left: 4px solid var(--primary);">
+                    <h4 style="margin-bottom: 1rem;">Comprometido</h4>
+                    <p style="color: var(--text-muted);">Alguien dispuesto a invertir tiempo y compromiso en su
+                        crecimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authority Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div data-aos="fade-right">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.fUpayrNxN3avbx9Veg5cMgHaJO?rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Rafa Alatorre" class="authority-img" style="width: 100%; max-width: 450px;">
+                </div>
+                <div data-aos="fade-left">
+                    <span class="text-primary outfit" style="font-weight: 700; letter-spacing: 2px;">TU MENTOR</span>
+                    <h2 style="font-size: 3rem; margin: 1rem 0;">Rafa Alatorre</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">
+                        Empresario digital, formador de networkers y creador de sistemas de ventas con presencia en
+                        Latinoamérica y Estados Unidos. Ha formado a cientos de closers profesionales.
+                    </p>
+                    <div style="display: flex; gap: 2rem;">
+                        <div>
+                            <h3 class="text-primary" style="font-size: 2rem;">10+</h3>
+                            <p style="font-size: 0.9rem;">Años de Exp.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-primary" style="font-size: 2rem;">1000+</h3>
+                            <p style="font-size: 0.9rem;">Estudiantes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section-padding text-center"
+        style="background: linear-gradient(to top, rgba(255,107,53,0.1), transparent);">
+        <div class="container">
+            <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 2.5rem;" data-aos="zoom-in">🚀 Reserva tu
+                lugar gratuito ahora</h2>
+            <a href="#registro" class="btn btn-primary" style="padding: 1.5rem 4rem; font-size: 1.3rem;">RESERVAR MI
+                ENTRADA GRATIS</a>
+            <p style="margin-top: 2rem; color: var(--text-muted);">Cupos limitados – acceso sin costo</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 3rem 0; border-top: 1px solid var(--glass-border); text-align: center;">
+        <div class="container">
+            <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 Mega Sales Academy. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Form redirection simulation
+        document.getElementById('leadForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            // In a real scenario, you'd fetch() to the webhook here
+            window.location.href = 'thanks.html';
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Sales - Academia de Closers High Ticket</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons & Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .sales-hero {
+            padding: 160px 0 100px;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.8)),
+                url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2000') center/cover;
+            text-align: center;
+        }
+
+        .price-card {
+            background: linear-gradient(145deg, rgba(255, 107, 53, 0.1), rgba(0, 0, 0, 0.5));
+            border: 2px solid var(--primary);
+            padding: 4rem;
+            border-radius: 2rem;
+            max-width: 500px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .module-item {
+            padding: 1.5rem;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 1rem;
+            margin-bottom: 1rem;
+            transition: var(--transition);
+        }
+
+        .module-item:hover {
+            border-color: var(--primary);
+            transform: scale(1.02);
+        }
+
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 107, 53, 0.1);
+            color: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header
+        style="position: fixed; top: 0; width: 100%; z-index: 100; background: rgba(15,23,42,0.8); backdrop-filter: blur(10px); padding: 1.5rem 0; border-bottom: 1px solid var(--glass-border);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo outfit" style="font-size: 1.8rem; font-weight: 900; letter-spacing: -1px;">
+                <span class="text-primary">MEGA</span>SALES
+            </div>
+            <a href="#precio" class="btn btn-primary" style="padding: 0.7rem 1.5rem; font-size: 0.9rem;">Unirme
+                Ahora</a>
+        </div>
+    </header>
+
+    <!-- Sales Hero -->
+    <section class="sales-hero">
+        <div class="container" data-aos="fade-up">
+            <span class="badge" style="color: var(--primary); border-color: var(--primary);">Membresía Exclusiva</span>
+            <h1 style="font-size: clamp(3rem, 8vw, 5rem); line-height: 1; margin: 1rem 0;">Mega Sales Academy</h1>
+            <h2 class="outfit"
+                style="font-size: 1.8rem; font-weight: 400; color: var(--text-muted); margin-bottom: 3rem;">
+                La factoría de <span class="text-primary">Closers High Ticket</span> que domina el mercado hispano.
+            </h2>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#precio" class="btn btn-primary" style="padding: 1.5rem 3rem;">🚀 QUIERO SER UN CLOSER
+                    PROFESIONAL</a>
+                <a href="#que-incluye" class="btn btn-outline" style="padding: 1.5rem 3rem;">Ver lo que incluye</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div data-aos="fade-right">
+                    <h2 class="outfit" style="font-size: 3rem; margin-bottom: 2rem;">¿Te sientes estancado con ingresos
+                        limitados?</h2>
+                    <p style="font-size: 1.2rem; color: var(--text-muted); line-height: 1.8;">
+                        La mayoría de las personas no sabe vender correctamente, depende de oportunidades locales y
+                        nunca desarrolla la habilidad más importante del mercado.
+                        <br><br>
+                        <span class="text-primary" style="font-weight: 700;">La venta profesional no es talento, es un
+                            proceso.</span>
+                    </p>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="glass-card" style="padding: 2.5rem;">
+                        <h4 class="outfit" style="margin-bottom: 1.5rem;">La mayoría de las personas:</h4>
+                        <ul style="font-size: 1.1rem;">
+                            <li style="margin-bottom: 1rem;"><i class="fas fa-times-circle text-primary"
+                                    style="margin-right: 15px;"></i> No sabe vender correctamente</li>
+                            <li style="margin-bottom: 1rem;"><i class="fas fa-times-circle text-primary"
+                                    style="margin-right: 15px;"></i> Vive de ingresos inestables</li>
+                            <li style="margin-bottom: 1rem;"><i class="fas fa-times-circle text-primary"
+                                    style="margin-right: 15px;"></i> Depende de oportunidades limitadas</li>
+                            <li style="margin-bottom: 0;"><i class="fas fa-times-circle text-primary"
+                                    style="margin-right: 15px;"></i> Nunca desarrolló la habilidad más importante del
+                                mercado</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="section-padding" id="que-incluye" style="background: rgba(0,0,0,0.2);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 4rem;" data-aos="fade-up">
+                <h2 style="font-size: 3rem;">Lo que incluye Mega Sales</h2>
+                <p style="color: var(--text-muted);">No es un curso, es un proceso de formación continua.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                <!-- Modules -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h4>Formación Estructurada</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">6 módulos clave para ir de
+                        principiante a experto.</p>
+                </div>
+                <!-- Role Playing -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-icon"><i class="fas fa-users"></i></div>
+                    <h4>Role Playing Semanal</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Sesiones en vivo para
+                        practicar objeciones y cierres.</p>
+                </div>
+                <!-- Experts -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-icon"><i class="fas fa-microphone"></i></div>
+                    <h4>Workshops con Expertos</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Aprende de closers que
+                        facturan millones actualmente.</p>
+                </div>
+                <!-- Community -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="benefit-icon"><i class="fas fa-comments"></i></div>
+                    <h4>Comunidad Privada</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Acceso a un ecosistema de
+                        networking y apoyo 24/7.</p>
+                </div>
+                <!-- Practice -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="benefit-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h4>Prácticas Reales</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Acceso a prospectos reales
+                        para medir tu desempeño.</p>
+                </div>
+                <!-- Job Board -->
+                <div class="module-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="benefit-icon"><i class="fas fa-briefcase"></i></div>
+                    <h4>Bolsa de Trabajo</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">Oportunidades exclusivas
+                        en proyectos de Fábrica Emprendedora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Result Section -->
+    <section class="section-padding text-center">
+        <div class="container">
+            <h2 class="outfit" style="font-size: 2.5rem; margin-bottom: 3rem;">Resultado Esperado</h2>
+            <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 800px; margin: 0 auto 3rem;">
+                Personas que completan el proceso pueden convertirse en closers profesionales, trabajar de forma remota
+                y generar ingresos entre $1,000 y $5,000 USD mensuales (según desempeño).
+            </p>
+            <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                <div class="glass-card" style="padding: 1.5rem; min-width: 200px;">
+                    <h3 class="text-primary">$1,000 - $5,000</h3>
+                    <p>Ingresos Potenciales</p>
+                </div>
+                <div class="glass-card" style="padding: 1.5rem; min-width: 200px;">
+                    <h3 class="text-primary">100% Remoto</h3>
+                    <p>Estilo de Vida</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section-padding" id="precio">
+        <div class="container text-center">
+            <div class="price-card" data-aos="zoom-in">
+                <span class="badge" style="position: absolute; top: 20px; right: 20px; background: var(--primary);">MAS
+                    ELEGIDO</span>
+                <h3 class="outfit" style="font-size: 1.5rem; margin-bottom: 1rem;">Membresía Mega Sales</h3>
+                <div style="font-size: 4rem; font-weight: 900; margin-bottom: 2rem;">
+                    $197<span style="font-size: 1rem; color: var(--text-muted); font-weight: 400;">/mes</span>
+                </div>
+                <ul style="text-align: left; margin-bottom: 3rem; color: var(--text-muted);">
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-primary"
+                            style="margin-right: 10px;"></i> Acceso a todos los módulos</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-primary"
+                            style="margin-right: 10px;"></i> Mentoria grupal semanal</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-primary"
+                            style="margin-right: 10px;"></i> Comunidad en Discord</li>
+                    <li style="margin-bottom: 0;"><i class="fas fa-check text-primary" style="margin-right: 10px;"></i>
+                        Certificación de Closer</li>
+                </ul>
+                <a href="#" class="btn btn-primary" style="width: 100%; font-size: 1.3rem;">🚀 ÚNETE A LA ACADEMIA</a>
+                <p style="font-size: 0.8rem; margin-top: 1.5rem; color: var(--text-muted);">Pago seguro vía Hotmart /
+                    Stripe. Cancela cuando quieras.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 5rem 0; border-top: 1px solid var(--glass-border);">
+        <div class="container text-center">
+            <div class="logo outfit" style="font-size: 2.5rem; font-weight: 900; margin-bottom: 1.5rem;">
+                <span class="text-primary">MEGA</span>SALES
+            </div>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem;">
+                Formamos la próxima generación de líderes en ventas digitales. ¿Estás listo para ser uno de ellos?
+            </p>
+            <div style="display: flex; justify-content: center; gap: 2rem; font-size: 1.5rem; margin-bottom: 3rem;">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">&copy; 2026 Mega Sales Academy. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+    </script>
+</body>
+
+</html>
